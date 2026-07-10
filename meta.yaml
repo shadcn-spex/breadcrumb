@@ -1,0 +1,11 @@
+name: breadcrumb
+org: shadcn-spex
+version: 0.1.0
+description: "Behavioral contract for the shadcn/ui breadcrumb: nav landmark with ordered-list trail, link vs aria-current page semantics, presentation-only separators and ellipsis, and asChild link composition."
+license: MIT
+repository: https://github.com/shadcn-spex/breadcrumb
+languages: [en]
+reference:
+  typescript:
+    agent: Claude Code
+    model: claude-fable-5
